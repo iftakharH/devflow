@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@clerk/react": "^6.16.1",
-    "convex": "^1.46.0",
+    "convex": "^1.51.2",
     "framer-motion": "^13.4.0",
     "lucide-react": "^1.47.0",
     "react": "^19.2.8",
